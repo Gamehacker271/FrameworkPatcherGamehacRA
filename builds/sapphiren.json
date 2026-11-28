@@ -1,0 +1,25 @@
+{
+  "device": "sapphiren",
+  "builds": {
+    "OS3.0.304.0.WNRMIXM": {
+      "android_version": "16",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "disable_secure_flag"
+      ],
+      "build_time": "2026-11-28T03:05:07Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "framework_patched.jar": "sha256:cd8bda62fde0dbf82db9133059d224eebb148be75488ed26f6016a8f8f6d2011",
+        "services_patched.jar": "sha256:d31a81066a1d5368b9f6a2f13ec546be0caf6b7f15a8107d90da6f154d584f2d",
+        "miui-services_patched.jar": "sha256:eafe61c80b168a473a0a8a0a76eb0fe2bc923e7a2abf755b1582cddd51a8e791",
+        "module_zip": "sha256:1fcf27ce378bd758e42b7f983ab77f5fa93623425a106b8f0591c10025a4d316"
+      },
+      "workflow_run_id": "46100921522",
+      "workflow_url": "https://github.com/Gamehacker271/FrameworkPatcherGamehacRA/actions/runs/46100921522",
+      "release_url": "https://github.com/Gamehacker271/FrameworkPatcherGamehacRA/releases/tag/build-tmp-46100921522"
+    }
+  },
+  "last_updated": "2026-11-28T03:05:51Z"
+}

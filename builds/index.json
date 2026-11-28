@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "devices": {
+    "sapphiren": {
+      "OS3.0.304.0.WNRMIXM": {
+        "android_version": "16",
+        "build_time": "2026-11-28T03:05:07Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/Gamehacker271/FrameworkPatcherGamehacRA/releases/tag/build-tmp-46100921522",
+        "workflow_url": "https://github.com/Gamehacker271/FrameworkPatcherGamehacRA/actions/runs/46100921522",
+        "features": [
+          "disable_signature_verification",
+          "disable_secure_flag"
+        ]
+      }
+    }
+  },
+  "last_updated": "2026-11-28T03:05:51Z",
+  "engine_version": "3.0.0"
+}
